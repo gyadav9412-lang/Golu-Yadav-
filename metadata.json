@@ -1,0 +1,6 @@
+{
+  "name": "FrameCut",
+  "description": "AI-powered Canva-style YouTube video editor with zero-lag large file streaming, automated cuts, Hinglish subtitles, music ducking, and watermark-free 4K export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

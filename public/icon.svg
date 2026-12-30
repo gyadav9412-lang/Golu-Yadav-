@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#0B0D12" />
+  <defs>
+    <linearGradient id="fcGrad" x1="140" y1="100" x2="410" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="55%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <linearGradient id="fcFold" x1="140" y1="140" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4C1D95" />
+      <stop offset="100%" stop-color="#6D28D9" />
+    </linearGradient>
+  </defs>
+  <polygon points="154,104 406,256 154,408" fill="none" stroke="url(#fcGrad)" stroke-width="52" stroke-linejoin="miter" />
+  <polygon points="154,104 210,138 210,374 154,408" fill="url(#fcFold)" opacity="0.85" />
+</svg>
